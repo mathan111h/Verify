@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Verifying...</title>
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+    #msg {
+      font-size: 2rem;
+    }
+    #finger {
+      display: none;
+      font-size: 10rem;
+      animation: shake 0.2s infinite;
+    }
+    @keyframes shake {
+      0% { transform: translate(0); }
+      25% { transform: translate(5px); }
+      50% { transform: translate(-5px); }
+      75% { transform: translate(5px); }
+      100% { transform: translate(0); }
+    }
+  </style>
+</head>
+<body>
+  <div id="msg">🔄 Verifying device security...</div>
+  <div id="finger">🖕</div>
+
+  <script>
+    setTimeout(() => {
+      document.getElementById("msg").style.display = "none";
+      document.getElementById("finger").style.display = "block";
+    }, 3000);
+  </script>
+</body>
+</html>
